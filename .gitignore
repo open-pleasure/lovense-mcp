@@ -1,0 +1,24 @@
+# Build artifacts
+*.exe
+build/
+
+# SDK references (not part of the project)
+WinSDK/
+WindowsBluetoothSDK/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Data files (user-specific)
+*.db
+
+# Research/reference data
+buttplug-device-config-v4.json
+LovenseToySupportConfig.csv
